@@ -20,7 +20,7 @@ api_key = st.sidebar.text_input(
 )
 model_name = st.sidebar.selectbox(
     "Model",
-    options=["llama-3.1-8b-instant", "llama-3.3-70b-versatile"],
+    options=["llama-3.1-8b-instant", "llama-3.3-70b-versatile", "openai/gpt-oss-120b", "openai/gpt-oss-20b"],
     index=0,
 )
 
